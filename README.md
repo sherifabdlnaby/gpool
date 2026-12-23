@@ -1,5 +1,7 @@
 # gpool - a generic context-aware resizable goroutines pool to bound concurrency
 
+<img src="assets/icon.svg" width="128" alt="gpool icon">
+
 [![Mentioned in Awesome Go](https://awesome.re/mentioned-badge.svg)](https://github.com/avelino/awesome-go#goroutines)
 <a>
   <img src="https://img.shields.io/github/v/tag/sherifabdlnaby/gpool?label=release&amp;sort=semver" alt="release">
