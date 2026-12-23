@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="A pool of nine slots with six in use">
+  <title>gpool</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00ADD8"/>
+      <stop offset="1" stop-color="#00607F"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <circle cx="34" cy="34" r="11" fill="#FFFFFF"/>
+  <circle cx="64" cy="34" r="11" fill="#FFFFFF"/>
+  <circle cx="94" cy="34" r="11" fill="#FFFFFF"/>
+  <circle cx="34" cy="64" r="11" fill="#FFFFFF"/>
+  <circle cx="64" cy="64" r="11" fill="#FFFFFF"/>
+  <circle cx="94" cy="64" r="11" fill="#FFFFFF"/>
+  <circle cx="34" cy="94" r="11" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-opacity=".6"/>
+  <circle cx="64" cy="94" r="11" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-opacity=".6"/>
+  <circle cx="94" cy="94" r="11" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-opacity=".6"/>
+</svg>
